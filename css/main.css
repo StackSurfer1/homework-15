@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  color: #222;
+  text-align: center;
+  padding: 0;
+}
+
+/* ===== HEADER ===== */
+header {
+  padding: 100px 20px;
+  color: white;
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(8px);
+  animation: fadeIn 1.5s ease;
+}
+
+.subtitle {
+  font-size: 1.2em;
+  opacity: 0.9;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  background: white;
+  margin: 40px auto;
+  padding: 40px;
+  width: 85%;
+  max-width: 700px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  animation: slideUp 1.5s ease;
+}
+
+/* ===== SKILLS ===== */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.skill {
+  background: linear-gradient(135deg, #66a6ff, #89f7fe);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 1em;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.skill:hover {
+  transform: scale(1.1);
+  background: linear-gradient(135deg, #5b8cff, #74d9ff);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  padding: 30px;
+  color: white;
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(8px);
+  font-size: 0.9em;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ======= 📱 Мобильные устройства ======= */
+@media (max-width: 600px) {
+  header {
+    padding: 60px 10px;
+  }
+
+  h1 {
+    font-size: 1.6em;
+  }
+
+  .subtitle {
+    font-size: 1em;
+  }
+
+  section {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .skills-list {
+    gap: 8px;
+  }
+
+  .skill {
+    padding: 8px 15px;
+    font-size: 0.9em;
+  }
+
+  footer {
+    font-size: 0.8em;
+    padding: 20px;
+  }
+}
+
+/* ======= 💻 Планшеты (портретная и альбомная ориентация) ======= */
+@media (min-width: 601px) and (max-width: 1024px) {
+  header {
+    padding: 80px 30px;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  section {
+    width: 90%;
+    padding: 30px;
+  }
+
+  .skills-list {
+    gap: 12px;
+  }
+
+  .skill {
+    padding: 10px 20px;
+    font-size: 1em;
+  }
+}
