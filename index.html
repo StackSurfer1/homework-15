@@ -1,35 +1,60 @@
 <!doctype html>
 <html lang="uk">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Моя Веб-Візитка</title>
-  <link rel="stylesheet" href="./css/main.css">
-</head>
-<body>
-  <header>
-    <h1>Привіт! Я Тимур 👋</h1>
-    <p class="subtitle">Майбутній розробник, який створює стильні сайти.</p>
-  </header>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Моя Веб-Візитка</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 
-  <section class="about">
-    <h2>Про мене</h2>
-    <p>Мені подобається вивчати веб-технології, дизайн та програмування. 
-       Я прагну створювати зручні та сучасні веб-сайти, які надихають.</p>
-  </section>
+    <style>
+      body { font-family: 'Poppins', sans-serif; }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes slideUp {
+        from { opacity: 0; transform: translateY(50px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .fade-in { animation: fadeIn 1.5s ease; }
+      .slide-up { animation: slideUp 1.5s ease; }
+    </style>
+    
+  </head>
 
-  <section class="skills">
-    <h2>Мої навички</h2>
-    <div class="skills-list">
-      <div class="skill">HTML</div>
-      <div class="skill">CSS</div>
-      <div class="skill">JavaScript</div>
-      <div class="skill">GitHub</div>
-    </div>
-  </section>
+  <body class="m-0 p-0 text-center text-gray-900 bg-gradient-to-br from-[#89f7fe] to-[#66a6ff]">
+    
+    <!-- HEADER  -->
+    <header class="p-10 md:p-20 text-white bg-black/25 backdrop-blur-md fade-in">
+      <h1 class="text-3xl md:text-4xl font-semibold mb-2">Привіт! Я Тимур 👋</h1>
+      <p class="text-lg opacity-90">Майбутній розробник, який створює стильні сайти.</p>
+    </header>
 
-  <footer>
-    <p>© 2025 Miтiш Тимур. Всі права захищено.</p>
-  </footer>
-</body>
+    <!--  ABOUT SECTION  -->
+    <section class="bg-white mx-auto my-10 p-5 md:p-10 w-[95%] md:w-[85%] max-w-[700px] rounded-xl shadow-lg slide-up">
+      <h2 class="text-2xl font-semibold mb-4">Про мене</h2>
+      <p>
+        Мені подобається вивчати веб-технології, дизайн та програмування.
+        Я прагну створювати зручні та сучасні веб-сайти, які надихають.
+      </p>
+    </section>
+
+    <!--  SKILLS -->
+    <section class="bg-white mx-auto my-10 p-5 md:p-10 w-[95%] md:w-[85%] max-w-[700px] rounded-xl shadow-lg slide-up">
+      <h2 class="text-2xl font-semibold mb-6">Мої навички</h2>
+      <div class="flex flex-wrap justify-center gap-3 md:gap-5">
+        <div class="bg-gradient-to-br from-[#66a6ff] to-[#89f7fe] text-white px-4 md:px-6 py-2 md:py-3 rounded-full font-semibold text-base md:text-lg transform transition hover:scale-110 hover:from-[#5b8cff] hover:to-[#74d9ff]">HTML</div>
+        <div class="bg-gradient-to-br from-[#66a6ff] to-[#89f7fe] text-white px-4 md:px-6 py-2 md:py-3 rounded-full font-semibold text-base md:text-lg transform transition hover:scale-110 hover:from-[#5b8cff] hover:to-[#74d9ff]">CSS</div>
+        <div class="bg-gradient-to-br from-[#66a6ff] to-[#89f7fe] text-white px-4 md:px-6 py-2 md:py-3 rounded-full font-semibold text-base md:text-lg transform transition hover:scale-110 hover:from-[#5b8cff] hover:to-[#74d9ff]">JavaScript</div>
+        <div class="bg-gradient-to-br from-[#66a6ff] to-[#89f7fe] text-white px-4 md:px-6 py-2 md:py-3 rounded-full font-semibold text-base md:text-lg transform transition hover:scale-110 hover:from-[#5b8cff] hover:to-[#74d9ff]">GitHub</div>
+      </div>
+    </section>
+
+    <!--  FOOTER  -->
+    <footer class="p-5 md:p-8 text-white bg-black/25 backdrop-blur-md text-sm md:text-base fade-in">
+      <p>© 2025 Мітiш Тимур. Всі права захищено.</p>
+    </footer>
+
+  </body>
 </html>
